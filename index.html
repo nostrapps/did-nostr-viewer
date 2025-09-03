@@ -63,13 +63,13 @@
       } from 'https://cdn.skypack.dev/preact@10.19.3/hooks'
 
       const DEFAULT_URI =
-        'https://nostr.rocks:4444/.well-known/did/nostr/f03922f9ce239dcf280a0ef1304978c10dc99aaa53d713925ced2bf3d323f56e.json'
+        'https://nostr.social/.well-known/did/nostr/f03922f9ce239dcf280a0ef1304978c10dc99aaa53d713925ced2bf3d323f56e.json'
 
       // Convert DID to URI
       function didToUri(did) {
         if (!did || !did.startsWith('did:nostr:')) return null
         const pubkey = did.replace('did:nostr:', '')
-        return `https://nostr.rocks:4444/.well-known/did/nostr/${pubkey}.json`
+        return `https://nostr.social/.well-known/did/nostr/${pubkey}.json`
       }
 
       // Extract base URL from current URI for relative navigation
